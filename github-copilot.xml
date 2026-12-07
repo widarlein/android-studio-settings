@@ -4,7 +4,7 @@
     <option name="enableNextEditSuggestions" value="true" />
     <option name="nesDefaultAppliedForFreePlan" value="true" />
     <option name="nesDefaultAppliedForCopilotNesExp" value="true" />
-    <option name="terminalRulesVersion" value="1" />
+    <option name="terminalRulesVersion" value="2" />
     <option name="legacyXdgConfigMigrated" value="true" />
   </component>
 </application>
